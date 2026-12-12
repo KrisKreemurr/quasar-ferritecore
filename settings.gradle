@@ -18,4 +18,5 @@ pluginManagement {
 }
 
 rootProject.name = "FerriteCore-${minecraft_version}"
-include("Common", "Fabric", "NeoForge")
+// Quasar MC: NeoForge only (the pack never runs Fabric)
+include("Common", "NeoForge")
